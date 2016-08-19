@@ -1,0 +1,1 @@
+[Syllabus](https://github.com/trojanmediaarts/iml400/wiki/)
