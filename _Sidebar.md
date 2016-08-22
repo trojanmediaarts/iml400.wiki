@@ -1,1 +1,3 @@
-[Syllabus](https://github.com/trojanmediaarts/iml400/wiki/)
+[Syllabus](https://github.com/trojanmediaarts/iml300/wiki/syllabus)  
+  
+
