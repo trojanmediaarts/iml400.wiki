@@ -8,9 +8,9 @@ _4 units_
 _Thursdays, August 25 - December 1, 5:00 - 7:50 PM_  
 _SCI L105_  
 
-__Professor:__ _Dr. Rhazes Spell_
-__Email:__ rspell {at} usc {dot} edu 
-__Office Hours:__
+__Professor:__ _Dr. Rhazes Spell_  
+__Email:__ rspell {at} usc {dot} edu  
+__Office Hours:__  
 
 
 ## Introduction
