@@ -3,14 +3,14 @@ IML 400: Creative Coding for the Web
 
 ### University of Southern California, Media Arts and Practice 
 
-Fall 2016  
-4 units
-Thursdays, August 25 - December 1, 5:00 - 7:50 PM  
-SCI L105  
+_Fall 2016_    
+_4 units_  
+_Thursdays, August 25 - December 1, 5:00 - 7:50 PM_  
+_SCI L105_  
 
-Professor: _Dr. Rhazes Spell_
-Email: rspell {at} usc {dot} edu 
-Office Hours:
+__Professor:__ _Dr. Rhazes Spell_
+__Email:__ rspell {at} usc {dot} edu 
+__Office Hours:__
 
 
 ## Introduction
