@@ -1,7 +1,8 @@
 IML 400: Creative Coding for the Web
 ===
 
-### University of Southern California, Media Arts and Practice 
+### University of Southern California
+### Media Arts and Practice 
 
 _Fall 2016_    
 _4 units_  
