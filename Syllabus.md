@@ -1,3 +1,7 @@
+Title: 
+Author: Rhazes Spell
+Base Header Level: 1
+
 IML 400: Creative Coding for the Web
 ===
 
@@ -12,7 +16,6 @@ _SCI L105_
 __Professor:__ _Dr. Rhazes Spell_  
 __Email:__ rspell {at} usc {dot} edu  
 __Office Hours:__  
-
 
 ## Introduction
 
