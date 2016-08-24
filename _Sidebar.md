@@ -1,5 +1,8 @@
 **[[Home]]**
-  
+ 
+**Student Reports**  
+* *[[Net Art | Internet Artist Reports]]*
+
 **[[Syllabus]]** 
    * *[Weekly Schedule](https://github.com/trojanmediaarts/iml400/wiki/Syllabus#weekly-schedule)*  
   
