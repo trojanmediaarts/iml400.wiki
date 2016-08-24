@@ -14,6 +14,6 @@ Throughout the semester you will be giving short reports on interesting internet
 ---
 
 ### Good Design
-*
+* []()
 ---
  
