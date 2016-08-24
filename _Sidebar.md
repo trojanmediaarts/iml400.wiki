@@ -1,6 +1,6 @@
 **[[Home]]**
  
-**Student Reports**  
+**[[Student Reports | Student Report Signups]]**  
 * [Net Art](https://github.com/trojanmediaarts/iml400/wiki/Student-Reports#internet-artists)
 * [Apps](https://github.com/trojanmediaarts/iml400/wiki/Student-Reports#web-apps)
 * [Design](https://github.com/trojanmediaarts/iml400/wiki/Student-Reports#good-design)
