@@ -1,7 +1,7 @@
 **[[Home]]**
  
 **Student Reports**  
-* *[Net Art](https://github.com/trojanmediaarts/iml400/wiki/Student-Reports#internet-artists)
+* [Net Art](https://github.com/trojanmediaarts/iml400/wiki/Student-Reports#internet-artists)
 
 **[[Syllabus]]** 
    * *[Weekly Schedule](https://github.com/trojanmediaarts/iml400/wiki/Syllabus#weekly-schedule)*  
