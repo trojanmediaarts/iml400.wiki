@@ -16,6 +16,7 @@
 * [[Week 1 Notes]]  
 * [[Assignment | Week 1 Assignment]]
 * [[Reading | Week 1 Reading]]
+* [[Resources | Week 1 Resources]]
 
 
 
