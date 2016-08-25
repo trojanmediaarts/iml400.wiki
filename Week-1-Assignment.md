@@ -1,23 +1,23 @@
-## Class Website
+## Landing Page (version 1)
 
-### 1. Signature color
+#### 1. Choose a signature color
 
 In the spirit of [Yves Klein](https://en.wikipedia.org/wiki/International_Klein_Blue) choose a signature color and record its  RGB value
 
-### 2. Spirit Animal
+#### 2. Find your Spirit Animal
 
 Complete the Spirit Animal quiz at [Spirit Animal Quiz](http://www.spiritanimal.info/spirit-animal-quiz/)
 
-#### IMPORTANT
+##### IMPORTANT
 __Record your answers to each of the questions in the quiz!!  We will be using this information later in the course.__  
   
 An easy way to do this is to get screen captures.  You can save the screen grabs as filenames:  
 
 > spiritAnimalQuiz_q1.jpg  
 
-### 3. Home page version 1
+#### 3. Make a landing page
 
-Using all of your web development skills build a first version of your class website and upload it to Storm.  
+Using all of your web development skills build a first version of your class website and upload it to Storm.  Do not use inline styles. Use an external style sheet. Do not use jQuery Plugins! You may use jQuery and you may use Javascript, but **NO** plugins or external libraries.  
 
 Your website should include:  
 
