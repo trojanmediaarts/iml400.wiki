@@ -289,6 +289,6 @@ Online javascript book. Well written with interactive exercises (in the 1st edit
 
 An accessible, detailed description of challenges and solutions for implementing HTML5 web applications. An explanation of the motivation and rationale for variety of HTML5 and JS packages can be found in the cryptically named chapters. This is a great starting place for advanced beginners and above as you start to tackle more complicated HTML projects and concepts.
 
-*[Learn CSS Layout the Pedantic Way](http://book.mixu.net/css/index.html)
+* [Learn CSS Layout the Pedantic Way](http://book.mixu.net/css/index.html)
 
 Ridiculously…well, pedantic. But very clear and very thorough. If you are ever frustrated by CSS and want to understand what seems like black magic then this is your resource.
