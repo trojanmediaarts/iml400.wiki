@@ -42,11 +42,21 @@ You will accomplish these goals through lectures and exercises covering the foll
 
 ## Grading
 
-#### Attendance & Participation (20%)
+#### Attendance (10%)
 
-#### Workshops (40%)
+Attendance in the class is mandatory. If you are unable to attend class please notify in advance and we can make alternative arrangements if necessary. This is an interactive class, not a lecture! As such it is important that you be present (physically and mentally) in class. You will get much more from the class by coming to class prepared and prepared to contribute to the discussion by asking questions, posing solutions and providing insightful critiques.
+
+#### Participation and community building ( 20% )
+
+You will have to present one report and informal presentation during the semester. In addition you will be reading and posing questions from the reading assignments. This work will be documented on the course wiki and assessed. The purpose of documenting your work on the wiki is to build the course knowledge base and foster discussions in class. 
+
+#### Homework ( 30% )
+
+Most weeks of the semester there will be a homework assignment. The homework will either extend work that we have begun in the class workshop or will build off of concepts covered in the lecture and workshop. The homework are your opportunity to expand your skills and practice new techniques. In general, you will be assessed on your level of effort more than the fit and finish of the final product except where noted.
 
 #### Final Project (40%)
+
+For the final project you will be conceptualizing, planning, designing and building a web application. In this project the process is as important as the final product. The project timeline is organized with a series of assessed stages to encourage you to follow a good design process. We will be working on the final project and critiquing milestone deliverables in class.
 
 
 
@@ -58,6 +68,9 @@ You will accomplish these goals through lectures and exercises covering the foll
 
 Late assignments are not acceptable without prior consent from the instructor. Late assignments will be docked one letter grade per day. Assignments that are more than 3 days late will not be accepted and will not receive credit.
 
+### Sketch Pads
+
+I expect you to bring your sketch pad and pen/pencil to every class. 
 
 ### Fair Use and Citation Guidelines
 
@@ -124,76 +137,104 @@ Note I may make changes to the content of the class during the semester to impro
 
 ### Week 1 (8/25): Introduction and Setup
 
+* Course introduction
+* Course setup
+* Skills Assessment
+* HTML/CSS review
 
 
 
 
+### Week 2: (9/1) HTML 101 Programming 101 
 
-### Week 2: (9/1) HTML 101 Programming 101 Introduction to logic, program flow, variables, functions
-
-
-
-
-
-
-### Week 3: (9/8) Programming 101 part 2 - Arrays, DOM, CSS Shapes Styling
-
-
-
-
-
-
-### Week 4: (9/15) jQuery Introduction 
+* Introduction to logic
+* Program flow
+* Variables
+* Functions
 
 
 
 
 
 
+### Week 3: (9/8) Programming 102 
 
-
-
-### Week 5: (9/22) Programming 101.3 Objects???  jQuery PlugIns - Parallax? 
-
-
-
-
-
-### Week 6: (9/29) Javascript Objects + JSON 
-
-
-
-Agenda - Workshop
+* Arrays
+* DOM
+* CSS Shapes Styling
 
 
 
 
 
 
-### Week 7: (10/6) Javascript Objects + JSON 
+### Week 4: (9/15) Programming 103 
+
+* Javascript Objects
+* jQuery and the DOM
 
 
 
-### Week 8: (10/13) 
 
 
 
 
-### Week 9: (10/20) 
+
+### Week 5: (9/22) Programming 101 part 3 jQuery 
+
+* jQuery plugins
 
 
 
-### Week 10: (10/27) 
 
-Workshop - Trello
+### Week 6: (9/29) Objects & APIs
 
-Assignment: Final Project proposals, mood board research, goals —>Draft in class presentation
+* Review Javascript Objects
+* JSON 
+* API introduction
 
 
 
-### Week 11: (11/3)
 
-### Week 12: (11/10)
+
+### Week 7: (10/6) APIs
+
+* Curating web APIs
+
+
+### Week 8: (10/13) Graphics and SVG
+
+* Introducing SVG
+* Introducing D3
+
+
+
+
+### Week 9: (10/20) Graphics and the Canvas
+
+* Introducing the Canvas
+* Native canvas drawing
+* P5js drawing
+
+
+### Week 10: (10/27) Net Art
+
+* Aesthetics of Net Art
+* Criticality and Net Art
+	* Structural critique
+	* Social critique
+* Introduce Final Project
+
+### Week 11: (11/3) User Experience
+
+* Introduction to User Experience
+* Design principles of effective user interface
+
+### Week 12: (11/10) User Experience
+
+* UX Design principles continued 
+* UI Frameworks (Bootstrap, React)
+
 
 ### Week 13: (11/17)
 
@@ -248,31 +289,6 @@ Online javascript book. Well written with interactive exercises (in the 1st edit
 
 An accessible, detailed description of challenges and solutions for implementing HTML5 web applications. An explanation of the motivation and rationale for variety of HTML5 and JS packages can be found in the cryptically named chapters. This is a great starting place for advanced beginners and above as you start to tackle more complicated HTML projects and concepts.
 
+*[Learn CSS Layout the Pedantic Way](http://book.mixu.net/css/index.html)
 
-
-Agenda - Lecture
-* Review code from last week
-
-Agenda - Lecture
-* Review code from last week
-
-Agenda - Lecture
-* Review code from last week
-
-Agenda - Lecture
-* Review code from last week
-
-Agenda - Lecture
-* Review code from last week
-
-Agenda - Lecture
-* Review code from last week
-
-Agenda - Lecture
-* Review code from last week
-
-Agenda - Lecture
-* Review code from last week
-
-Agenda - Lecture
-* Review code from last week
+Ridiculously…well, pedantic. But very clear and very thorough. If you are ever frustrated by CSS and want to understand what seems like black magic then this is your resource.
