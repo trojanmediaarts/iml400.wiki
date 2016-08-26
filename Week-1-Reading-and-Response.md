@@ -17,7 +17,7 @@ You may respond if you have a thought, edit or answer. If you do respond please 
 
 #### bcbrooks13
 
-1. This is my query?
+1. This is my query?  
 _Amen, sista!_
 
 2. Another one??  
