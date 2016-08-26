@@ -1,3 +1,5 @@
+Base Header Level: 1
+
 IML 400: Creative Coding for the Web
 ===
 
@@ -25,10 +27,11 @@ Lecture/Discussion time will serve to study the web as a medium from historical,
 
 At the end of this course you should:
 
+* Have developed project planning and execution skills
+* Have more familiarity with contemporary web developement practices
 * Be able to conceptualize and implement a web based design intervention ( from concept to information presentation, interactive experience)
-* Deeper understanding of network media as a platform for expression, intervention and social agency, critical engagement
-* Develop a project plan and execution skills
-* Develop familiarity with contemporary networked practices
+* Have a deeper understanding of network media as a platform for expression, intervention and social agency, critical engagement
+
 
 
 #### Objectives
@@ -36,9 +39,9 @@ At the end of this course you should:
 You will accomplish these goals through lectures and exercises covering the following objectives:
 
 * Be able to configure and run a web server
-* Implement web pages with good technical architecture (separation of concerns - content, presentation and interaction)
-* Analyze and deconstruct existing web solutions for reverse engineering
+* Implement web pages with good technical architecture 
 * Use project planning software to plan and execute a moderately complex design project  
+* Use Design Research principles to formulate a strong project concept
 
 ## Grading
 
@@ -145,7 +148,7 @@ Note I may make changes to the content of the class during the semester to impro
 
 
 
-### Week 2: (9/1) HTML 101 Programming 101 
+### Week 2: (9/1) Programming 101 
 
 * Introduction to logic
 * Program flow
@@ -180,12 +183,14 @@ Note I may make changes to the content of the class during the semester to impro
 
 
 
-### Week 5: (9/22) Programming 101 part 3 jQuery 
+### Week 5: (9/22) Programming 103.2 jQuery 
 
 * jQuery plugins
 
 
 
+
+### MODULE - APIs and Networking
 
 ### Week 6: (9/29) Objects & APIs
 
@@ -202,6 +207,8 @@ Note I may make changes to the content of the class during the semester to impro
 * Curating web APIs
 
 
+### MODULE - Graphics
+
 ### Week 8: (10/13) Graphics and SVG
 
 * Introducing SVG
@@ -217,6 +224,8 @@ Note I may make changes to the content of the class during the semester to impro
 * P5js drawing
 
 
+### MODULE - Net Art
+
 ### Week 10: (10/27) Net Art
 
 * Aesthetics of Net Art
@@ -224,6 +233,8 @@ Note I may make changes to the content of the class during the semester to impro
 	* Structural critique
 	* Social critique
 * Introduce Final Project
+
+### MODULE - UX
 
 ### Week 11: (11/3) User Experience
 
@@ -235,6 +246,8 @@ Note I may make changes to the content of the class during the semester to impro
 * UX Design principles continued 
 * UI Frameworks (Bootstrap, React)
 
+
+### MODULE - Final Projects
 
 ### Week 13: (11/17)
 
