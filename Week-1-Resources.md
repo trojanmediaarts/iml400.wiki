@@ -11,5 +11,6 @@
    * [Emmet Plugin](https://github.com/emmetio/brackets-emmet)  
    * [Emmet Docs](http://docs.emmet.io/)
    * [Emmet Cheatsheet](http://docs.emmet.io/cheat-sheet/)
-4. [CodePen](http://codepen.io)  
-5. [NodeJS](http://nodejs.org)
+4. [Sublime Emmet Plugin](http://emmet.io/download/)
+5. [CodePen](http://codepen.io)  
+6. [NodeJS](http://nodejs.org)
