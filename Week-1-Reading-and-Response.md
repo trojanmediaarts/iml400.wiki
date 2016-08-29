@@ -28,3 +28,12 @@ _Amen, sista!_
 3. Still confused ??
 
 ---
+
+#### alyaomar
+1. Is the author implying that rigid protocols is what causes viruses and bugs to be created? 
+
+2. If the author here takes issue with “rigid protocols and “singular operating systems,” what would be his assessment on standardizing web use with good practice and updated rules with every new HTML4, 5, etc?  
+
+3. What kind of memes are the kinds that generate energy and traffic? Is there even a science to “memetic engineering"?
+
+---
