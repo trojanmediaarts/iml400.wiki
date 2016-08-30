@@ -46,3 +46,14 @@ _Amen, sista!_
 3. Question 3  
 
 ---
+
+#### vinnytammu
+
+1. The writer talks about communities that drive and are motivated by their active context. Would this memetic engineering ever reach a plateau or reach it's carrying capacity.
+
+2. When would being connected LIVE feel not enough or would we reach a point of desensitization? Have we already?
+
+3. Is this another instance of "The Death of the Author?"
+
+---
+
