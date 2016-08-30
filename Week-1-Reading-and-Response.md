@@ -58,8 +58,8 @@ _Amen, sista!_
 ---
 
 #### naseck
-1. Question 1  
+1. Do television producers and magazine publishers still consider their mediums of advertising superior to the Internet today?  
 
-2. Question 2  
+2. Is the author comparing the systems of the Internet to nature?
 
-3. Question 3
+3. How has the relationship between chaos and order changed on the Internet changed since 1997?
