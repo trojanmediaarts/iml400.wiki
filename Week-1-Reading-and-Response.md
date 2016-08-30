@@ -37,3 +37,12 @@ _Amen, sista!_
 3. What kind of memes are the kinds that generate energy and traffic? Is there even a science to “memetic engineering"?
 
 ---
+
+#### salbagli
+1. Question 1  
+
+2. Question 2  
+
+3. Question 3  
+
+---
