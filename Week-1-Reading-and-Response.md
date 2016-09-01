@@ -22,7 +22,7 @@ You may respond if you have a thought, edit or answer. If you do respond please 
 
 1. What does the author mean when he says that the internet is about being in the right place at the right time?
 
-2. Another one??  
+2. How is the internet organized?  
 
 3. Still confused ??
 
