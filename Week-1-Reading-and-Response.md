@@ -24,7 +24,7 @@ You may respond if you have a thought, edit or answer. If you do respond please 
 
 2. How is the internet organized?  
 
-3. Still confused ??
+3. What is more important on the internet content or context? 
 
 ---
 
