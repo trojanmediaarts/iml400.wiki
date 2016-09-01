@@ -80,6 +80,8 @@ You may respond if you have a thought, edit or answer. If you do respond please 
 
 3. Is artists relying on publishing their work online now to get fame to their art better because of the greater audience capacity or worse because you aren't experiencing it in an art gallery?   
 
+---
+
 #### saniya22  
 
 1. Will the internet continue to remain a self-organizing adapting system in the future? / What are the viable threats to its existence?  
