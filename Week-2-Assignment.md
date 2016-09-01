@@ -1,32 +1,19 @@
-## Interactive reading on javascript variables 
-
-* [Eloquent Javascript, 1edition!! Chapter 2 (to Exercise 2.2)](http://eloquentjavascript.net/1st_edition/chapter2.html)  
-
-   * Read through chapter 2 and write out a flowchart for the code in Exercise 2.1, 2.2 and 2.3  
-        * Post a picture of your flowchart and the text of the code on your website  
-	* Level 2, implement the solution using blocky  
-	* Level 3, translate that into code in the code editor provided on the page  
-
-## IDEA: 
-Translate the Logo Teach Turtle to Talk Exercises to Javascript….Use your Flow Diagrams
 
 
-## Programmatic Thinking - Flow Charting
-
-For the following assignment you only have to use the chart symbols in the example Flowchart. Namely, the Oval, Parallelogram, Square, Diamond  and arrows.
-
-
-
+### 1. [Read Flow Charts, section 2.1](http://philosophy.hku.hk/think/strategy/chart.php)
+  * _we will cover this in class, but here is a reference if you need it_  
+    * we are only concerned with the Oval, Parallelogram, Square, Diamond  and arrow symbols.
 
 ### 2. Flow chart
 
-* Write a flow chart for a program that will ask a user what year of school they are starting. If they respond 1 the program will output:
+* Write a flow chart for a program that will ask a user what year of school they are starting.  
+  * If they respond 1 the program will output:
 
-“Welcome to College!”  
+     > “Welcome to College!”  
 
-If they enter 2 the program will output:  
+   * If they enter 2 the program will output:  
 
-“Good luck. Hope you avoid that sophmore slump”  
+    > “Good luck. Hope you avoid that sophmore slump”  
 
 If they enter 3 the program will output:  
 
@@ -41,5 +28,22 @@ If the enter a number greater than 4 the program will output:
 “Still hiding out from the real world, huh?”  
 
 * Take a picture of your flow chart and post it to your website
+
+### 3. [Eloquent Javascript, 1edition!! Chapter 2 (to Exercise 2.2)](http://eloquentjavascript.net/1st_edition/chapter2.html)  
+
+   * For exercises 2.1
+      1. Write out a flowchart for the code.
+      2. Use your flowchart to try to answer the questions.
+      3. Check the solution.
+
+   * For exercises 2.2 and 2.3
+      1. Write out a flowchart for the code.
+      2. Use your flowchart, the reading and the hints in the problem statment to enter a solution. 
+      3. Check the solution.
+
+        * Post a picture of your flowchart on your website along with a link to the original problem
+
+
+
 
 
