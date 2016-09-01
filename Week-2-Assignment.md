@@ -23,9 +23,11 @@
 
      > “Shh! Do you hear that?!? That’s responsibility knocking at the door!!”  
 
-If the enter a number greater than 4 the program will output:  
+  * If the enter a number greater than 4 the program will output:  
 
-“Still hiding out from the real world, huh?”  
+     > “Still hiding out from the real world, huh?”  
+
+_feel free the replace the jokes above with your own if you think you are funnier than me._  
 
 * Take a picture of your flow chart and post it to your website
 
