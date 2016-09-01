@@ -61,7 +61,7 @@ You may respond if you have a thought, edit or answer. If you do respond please 
 
 2. Is the author comparing the systems of the Internet to systems of nature?
 
-3. How has the relationship between chaos and order changed on the Internet  since 1997?
+**3. How has the relationship between chaos and order changed on the Internet  since 1997?**
 ---
 
 #### valeriva
