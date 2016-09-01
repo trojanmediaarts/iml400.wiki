@@ -2,7 +2,8 @@
 
 * [Eloquent Javascript, 1edition!! Chapter 2 (to Exercise 2.2)](http://eloquentjavascript.net/1st_edition/chapter2.html)  
 
-   * Read through chapter 2 and write out a flowchart for the code in Exercise 2.1  
+   * Read through chapter 2 and write out a flowchart for the code in Exercise 2.1, 2.2 and 2.3  
+        * Post a picture of your flowchart and the text of the code on your website  
 	* Level 2, implement the solution using blocky  
 	* Level 3, translate that into code in the code editor provided on the page  
 
@@ -15,12 +16,6 @@ Translate the Logo Teach Turtle to Talk Exercises to Javascript….Use your Flow
 For the following assignment you only have to use the chart symbols in the example Flowchart. Namely, the Oval, Parallelogram, Square, Diamond  and arrows.
 
 
-### 1. Flow chart warm-up
-Not necessary for warm-up because we will do this in workshop?? Document this on the site though.
-
-Write a flow chart for a program that asks a user for their name and there favorite number then outputs “Hello, _____ “ N times, where the blank will be whatever their name is and N is whatever their favorite number is.
-	
-* Take a picture of your flow chart and post it to your website
 
 
 ### 2. Flow chart
@@ -48,10 +43,3 @@ If the enter a number greater than 4 the program will output:
 * Take a picture of your flow chart and post it to your website
 
 
-
-- Stub out a static bruin trojan grid ( 20 x 5 )
-
-	
-* Document what you did and post it to your website under Assignments
-
-* Post reading questions
