@@ -11,17 +11,17 @@
 
      > “Welcome to College!”  
 
-   * If they enter 2 the program will output:  
+  * If they enter 2 the program will output:  
 
-    > “Good luck. Hope you avoid that sophmore slump”  
+     > “Good luck. Hope you avoid that sophmore slump”  
 
-If they enter 3 the program will output:  
+  * If they enter 3 the program will output:  
 
-“ This your last year before you have to start worrying about the real world”  
+     > “This your last year before you have to start worrying about the real world”  
 
-If they enter 4 the program will output:  
+  * If they enter 4 the program will output:  
 
-“Shh! Do you hear that?!? That’s responsibility knocking at the door!!”  
+     > “Shh! Do you hear that?!? That’s responsibility knocking at the door!!”  
 
 If the enter a number greater than 4 the program will output:  
 
@@ -38,7 +38,7 @@ If the enter a number greater than 4 the program will output:
 
    * For exercises 2.2 and 2.3
       1. Write out a flowchart for the code.
-      2. Use your flowchart, the reading and the hints in the problem statment to enter a solution. 
+      2. Use your flowchart, the reading and the hints in the problem statement to enter a solution. 
       3. Check the solution.
 
         * Post a picture of your flowchart on your website along with a link to the original problem
