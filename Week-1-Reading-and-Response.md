@@ -91,3 +91,12 @@ You may respond if you have a thought, edit or answer. If you do respond please 
 3. Can we compare the organic way the internet has grown and expanded to how growth occurs in nature?  
 
 ---
+#### biaynabogosian
+
+1. How does the concept of simplexity apply to the analysis of the internet aesthetics?
+
+2. How does Marshall McLuhan's statement that "The medium is the message" apply to this article?
+
+3. If cities today are pen-air computers that follow the same interconnected model of the internet, how does this "context as a medium" argument apply to them?
+
+---
