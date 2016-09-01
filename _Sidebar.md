@@ -18,6 +18,12 @@
 * [[Reading | Week 1 Reading]]
 * [[Resources | Week 1 Resources]]
 
+*Week 2*
+* [[Week 2 Notes]]  
+* [[Assignment | Week 2 Assignment]]
+* [[Reading | Week 2 Reading]]
+* [[Resources | Week 2 Resources]]
+
 
 
 
