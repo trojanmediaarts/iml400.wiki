@@ -3,7 +3,7 @@ Week 1 Reading
 
 1. Joi Ito, [“Aesthetics of the Internet”](https://joi.ito.com/weblog/1997/06/19/aesthetics-of-t.html#more)
 
-** Your reading questions are due by 8:00AM the day of class **.
+**Your reading questions are due by 8:00AM the day of class**.
 
 
 ## Questions
