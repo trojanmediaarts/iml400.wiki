@@ -2,7 +2,7 @@
 
 * [Eloquent Javascript, 1edition!! Chapter 2 (to Exercise 2.2)](http://eloquentjavascript.net/1st_edition/chapter2.html)  
 
-   * Read through chapter 2 and write out a flowchart for the solution to exercises 2.2 and 2.3  
+   * Read through chapter 2 and write out a flowchart for the code in Exercise 2.1  
 	* Level 2, implement the solution using blocky  
 	* Level 3, translate that into code in the code editor provided on the page  
 
