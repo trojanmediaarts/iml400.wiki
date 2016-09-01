@@ -63,8 +63,16 @@ You may respond if you have a thought, edit or answer. If you do respond please 
 
 3. How has the relationship between chaos and order changed on the Internet  since 1997?
 
----
+---  
 
+#### cdiloreto
+1. If, according to the author, Internet is "a medium not suited for the delivery of high volumes of the same information" how are video streaming and online publishing services so popular?
+
+2. How would a "system" (that encourages both order and chaos) be explicitly enacted?
+
+3. Do systems such as this exist today? How effective are they?
+
+---
 #### valeriva
 1.   Would the internet still be considered an anarchy today?  
 
