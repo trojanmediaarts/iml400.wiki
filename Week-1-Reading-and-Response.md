@@ -62,3 +62,11 @@ You may respond if you have a thought, edit or answer. If you do respond please 
 2. Is the author comparing the systems of the Internet to systems of nature?
 
 3. How has the relationship between chaos and order changed on the Internet  since 1997?
+---
+
+#### valeriva
+1.   Would the internet still be considered an anarchy today?  
+
+2. Since people can now constantly be connected all the time, would that make the internet more chaotic or more organized?  
+
+3. Is artists relying on publishing their work online now to get fame to their art better because of the greater audience capacity or worse because you aren't experiencing it in an art gallery?   
