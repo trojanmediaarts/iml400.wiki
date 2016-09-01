@@ -79,3 +79,13 @@ You may respond if you have a thought, edit or answer. If you do respond please 
 2. Since people can now constantly be connected all the time, would that make the internet more chaotic or more organized?  
 
 3. Is artists relying on publishing their work online now to get fame to their art better because of the greater audience capacity or worse because you aren't experiencing it in an art gallery?   
+
+#### saniya22  
+
+1. Will the internet continue to remain a self-organizing adapting system in the future? / What are the viable threats to its existence?  
+
+2. Given the improvement in internet connections since this article was published, is it more important to have the right content now than context?  
+
+3. Can we compare the organic way the internet has grown and expanded to how growth occurs in nature?  
+
+---
