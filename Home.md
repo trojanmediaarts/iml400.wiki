@@ -1,5 +1,3 @@
-[[images/if_flow_diagram.png]]
-
 IML 400: Creative Coding for the Web
 ===
 
