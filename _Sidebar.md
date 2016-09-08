@@ -24,6 +24,11 @@
 * [[Reading | Week 2 Reading]]
 * [[Resources | Week 2 Resources]]
 
+*Week 3*
+* [[Week 3 Notes]]  
+* [[Assignment | Week 3 Assignment]]
+* [[Resources | Week 3 Resources]]
+
 
 
 
