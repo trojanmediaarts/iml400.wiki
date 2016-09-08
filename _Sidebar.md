@@ -25,7 +25,7 @@
 * [[Resources | Week 2 Resources]]
 
 *Week 3*
-* [[Week 3 Notes]]  
+* [[Week 3 Slides]]  
 * [[Assignment | Week 3 Assignment]]
 * [[Resources | Week 3 Resources]]
 
