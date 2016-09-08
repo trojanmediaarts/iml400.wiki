@@ -12,12 +12,13 @@ Add your signature color to the course landing page
 
 ## 3. Tutorial
 * [Khan Academy - Logic and Conditionals](https://www.khanacademy.org/computing/computer-programming/programming/logic-if-statements/p/if-statements)
+    * Stop at the Project  
 
 * [Khan Academy - Introduction to Arrays](https://www.khanacademy.org/computing/computer-programming/programming/arrays/p/intro-to-arrays)
     * Stop at the Project  
 
 * [Khan Academy - Introduction to Objects](https://www.khanacademy.org/computing/computer-programming/programming/objects/p/intro-to-objects)
-
+    * Stop at the Project  
 
 ## 4. Coding Challenge: 
 
