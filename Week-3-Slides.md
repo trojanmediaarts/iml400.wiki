@@ -19,6 +19,7 @@ IML 400 Creative Coding for the Web
 		* Arrays		
 		* Built on JS objects
 	* DOM
+
 ---
 
 ## Agenda
