@@ -12,8 +12,8 @@
 	<link rel="apple-touch-icon" href="http://a-o-a.xyz//img/icon/fav-180x180.png" sizes="180x180"> 
 	<title>IML 400 Student Landing Page</title>
 	<style>
-	.sebastian { 
-		background: deeppink;
+	.sebastian { /* 1 */
+		background: #1A1A1A;
 	}
 	.biayna { /* 2 */
 		background: #343434;
