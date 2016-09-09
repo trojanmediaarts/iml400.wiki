@@ -85,7 +85,7 @@
 				</div>
 
 				<div class="sc-1-4">
-					<a href="http://storm.usc.edu/~">
+					<a href="http://storm.usc.edu/~bbogosia">
 						<div class="student_card biayna"></div>
 						<h2>
 							biayna
