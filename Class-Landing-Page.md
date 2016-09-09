@@ -46,9 +46,9 @@
 		background: #6B6B6B;
 	}
 	.valeri { /* 12 */
-		background: #959595;
+		background: #d58bd8;
 	}
-	.mark {
+	.mark { /* 13 */
 		background: rgb(59,127,125);
 	}
 	</style>
@@ -177,7 +177,7 @@
 				</div>
 
 				<div class="sc-1-4">
-					<a href="http://storm.usc.edu/~">
+					<a href="http://storm.usc.edu/~valeriva">
 						<div class="student_card valeri"></div>
 						<h2>
 							valeri
