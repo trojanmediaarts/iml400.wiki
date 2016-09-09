@@ -45,7 +45,7 @@
 	.saniya { /* 11 */
 		background: #6B6B6B;
 	}
-	.valeri { /* 12 */
+	.valeri { 
 		background: #d58bd8;
 	}
 	.mark { /* 13 */
