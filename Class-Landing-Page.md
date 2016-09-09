@@ -39,8 +39,8 @@
 	.max { /* 9 */
 		background: #AFAFAF;
 	}
-	.alya { /* 10 */
-		background: #404040;
+	.alya { 
+		background: #FFA500;
 	}
 	.saniya { /* 11 */
 		background: #6B6B6B;
