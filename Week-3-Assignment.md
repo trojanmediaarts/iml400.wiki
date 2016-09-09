@@ -1,6 +1,6 @@
 ## 1. Course Landing Page
 
-Add your signature color to the course landing page
+Add your [[Edit Your Signature Color | Class Landing Page]]   to the course landing page
 
 ## 2. Personal Landing Page
 
