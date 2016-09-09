@@ -48,7 +48,7 @@
 	.valeri { /* 12 */
 		background: #959595;
 	}
-	.mark { /* 13 */
+	.mark {
 		background: rgb(59,127,125);
 	}
 	</style>
