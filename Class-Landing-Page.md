@@ -33,8 +33,8 @@
 	.melody { /* 7 */
 		background: #111111;
 	}
-	.rachel { /* 8 */
-		background: #8B8B8B;
+	.rachel { 
+		background: #ffffff;
 	}
 	.max { /* 9 */
 		background: #AFAFAF;
