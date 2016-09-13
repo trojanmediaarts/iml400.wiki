@@ -37,7 +37,7 @@
 		background: #ffffff;
 	}
 	.max { /* 9 */
-		background: #AFAFAF;
+		background: #A0C1E6;
 	}
 	.alya { 
 		background: #FFA500;
@@ -149,7 +149,7 @@
 				</div>
 
 				<div class="sc-1-4">
-					<a href="http://storm.usc.edu/~">
+					<a href="http://storm.usc.edu/~naseck">
 						<div class="student_card max"></div>
 						<h2>
 							max
