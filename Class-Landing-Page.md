@@ -19,7 +19,7 @@
 		background: #343434;
 	}
 	.alex { /* 3 */
-		background: #E5E5E5;
+		background: #50729F;
 	}
 	.caroline { /* 4 */
 		background: #828282;
