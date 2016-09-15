@@ -28,7 +28,7 @@
 		background: #888BB2;
 	}
 	.tammu { /* 6 */
-		background: #2F2F2F;
+		background: #003153;
 	}
 	.melody { /* 7 */
 		background: #111111;
