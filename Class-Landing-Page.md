@@ -22,7 +22,7 @@
 		background: #50729F;
 	}
 	.caroline { /* 4 */
-		background: #828282;
+		background: #FF194C;
 	}
 	.carolyn { /* 5 */
 		background: #888BB2;
