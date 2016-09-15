@@ -168,7 +168,7 @@
 				</div>
 
 				<div class="sc-1-4">
-					<a href="http://storm.usc.edu/~">
+					<a href="http://storm.usc.edu/~saniyapo/IML400">
 						<div class="student_card saniya"></div>
 						<h2>
 							saniya
