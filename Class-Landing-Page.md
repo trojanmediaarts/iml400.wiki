@@ -25,7 +25,7 @@
 		background: #828282;
 	}
 	.carolyn { /* 5 */
-		background: #494949;
+		background: #888BB2;
 	}
 	.tammu { /* 6 */
 		background: #2F2F2F;
