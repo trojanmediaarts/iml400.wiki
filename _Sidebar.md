@@ -29,6 +29,10 @@
 * [[Assignment | Week 3 Assignment]]
 * [[Resources | Week 3 Resources]]
 
+*Week 4*
+* [[Week 4 Slides]]  
+* [[Assignment | Week 4 Assignment]]
+* [[Resources | Week 4 Resources]]
 
 
 
