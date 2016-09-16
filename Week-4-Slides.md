@@ -401,8 +401,14 @@ https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Properties_Reference
 ---
 
 Set Text of a node (innerHTML or textContent)
-$html.getElementsByTagName("p")[0].textContent = "Dis is da text"
+```javascript
+$html.getElementsByTagName("p")[0].textContent = 
 "Dis is da text"
+```
+
+---
 
 Get Text of a node (innerHTML or textContent):
+```javascript
 $html.getElementsByTagName("p")[0].innerHTML
+```
