@@ -35,7 +35,8 @@
 * [[Resources | Week 4 Resources]]
 
 *Week 5*
-* [[Spirit Animal Styles]]
+* [[Spirit Animal CSS]]
+* [[Spirit Animal HTML]]
 
 
   
