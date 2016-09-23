@@ -43,7 +43,7 @@
 		background: #FFA500;
 	}
 	.saniya { /* 11 */
-		background: #6B6B6B;
+		background: #CFFFDD;
 	}
 	.valeri { 
 		background: #d58bd8;
