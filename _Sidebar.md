@@ -34,6 +34,8 @@
 * [[Assignment | Week 4 Assignment]]
 * [[Resources | Week 4 Resources]]
 
+*Week 5*
+* [[Spirit Animal Styles]]
 
 
   
