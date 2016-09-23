@@ -149,7 +149,7 @@
 				</div>
 
 				<div class="sc-1-4">
-					<a href="http://storm.usc.edu/~naseck">
+					<a href="http://storm.usc.edu/~naseck/iml400">
 						<div class="student_card max"></div>
 						<h2>
 							max
