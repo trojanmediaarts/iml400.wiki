@@ -159,7 +159,7 @@
 				</div>
 
 				<div class="sc-1-4">
-					<a href="http://storm.usc.edu/~alyaomar">
+					<a href="http://storm.usc.edu/~alyaomar/iml400">
 						<div class="student_card alya"></div>
 						<h2>
 							alya
