@@ -94,7 +94,7 @@
 				</div>
 
 				<div class="sc-1-4">
-					<a href="http://storm.usc.edu/~abowman">
+					<a href="http://storm.usc.edu/~abowman/iml400/">
 						<div class="student_card alex"></div>
 						<h2>
 							alex
