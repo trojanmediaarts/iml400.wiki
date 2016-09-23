@@ -130,7 +130,7 @@
 				</div>
 
 				<div class="sc-1-4">
-					<a href="http://storm.usc.edu/~">
+					<a href="http://storm.usc.edu/~mingming">
 						<div class="student_card melody"></div>
 						<h2>
 							melody
