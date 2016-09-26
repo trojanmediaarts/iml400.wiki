@@ -31,7 +31,7 @@
 		background: #003153;
 	}
 	.melody { /* 7 */
-		background: #111111;
+		background: #dcad5f;
 	}
 	.rachel { 
 		background: #ffffff;
