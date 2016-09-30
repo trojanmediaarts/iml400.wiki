@@ -38,6 +38,10 @@
 * [[Spirit Animal CSS]]
 * [[Spirit Animal HTML]]
 
+*Week 6*
+* [[Assignment | Week 6 Assignment]]
+* [[Resources | Week 6 Resources]]
+
 
   
 
