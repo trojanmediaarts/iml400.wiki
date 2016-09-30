@@ -42,6 +42,7 @@
 * [[Week 6 Slides]]
 * [[Assignment | Week 6 Assignment]]
 * [[Resources | Week 6 Resources]]
+* [[Week 6 Reading and Response ]]
 
 
   
