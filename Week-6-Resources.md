@@ -1,5 +1,10 @@
 ## Week 6 Resources
 
+### Sample Code from Class
+
+
+### Links
+
 * [Spotify API](http://developer.spotify.com)  
 * [Saving Google Chrome Session - read the 2nd response](http://stackoverflow.com/questions/7627113/save-the-console-log-in-chrome-to-a-file)  
 
