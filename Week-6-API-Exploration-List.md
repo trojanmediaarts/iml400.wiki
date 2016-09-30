@@ -1,5 +1,6 @@
 ### Enter your details below.  
 
+---
 
 **Name**  
 _[Name of API exploring](http://developer.spotify.com)_
