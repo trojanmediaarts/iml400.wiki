@@ -1,7 +1,8 @@
 ## Week 6 Resources
 
 ### Sample Code from Class
-
+* [HTML Template](https://gist.github.com/trojanmediaarts/961c50aa2f100fc79ba271a0b7ffe8be)
+* [Spotify Sandbox Code](https://gist.github.com/trojanmediaarts/f5c39d2cb52163c57556f5f722fc0fd8)
 
 ### Links
 
