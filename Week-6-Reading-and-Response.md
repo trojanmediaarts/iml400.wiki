@@ -27,4 +27,12 @@ _Amen, sista!_
 
 3. Still confused ??
 
+#### naseck
+
+1. If sites like Facebook and Twitter are productive means of society, can a simple post on one of these sites be considered as art?
+
+2. Thorp seems to see great potentially in APIs to convey social messages. When did people begin using APIs for this purpose?
+
+3. As there are many issues of privacy and the availability of data today, how will companies choose to release their APIs and what kind of reactions will occur when they choose to limit access?
+
 ---
