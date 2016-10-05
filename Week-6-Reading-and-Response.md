@@ -22,7 +22,7 @@ You may respond if you have a thought, edit or answer. If you do respond please 
 
 1. What is the act of "bridging?"
 
-2. Another one??  
+2. Why was it shocking for Twitter to keep their API open? 
 
 3. Still confused ??
 
