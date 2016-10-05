@@ -24,7 +24,7 @@ You may respond if you have a thought, edit or answer. If you do respond please 
 
 2. Why was it shocking for Twitter to keep their API open? 
 
-3. Is there a way to add visuals to an API? 
+3. Is there a way to add visuals or CSS to an API? 
 
 #### naseck
 
