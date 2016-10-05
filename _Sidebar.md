@@ -44,6 +44,9 @@
 * [[Resources | Week 6 Resources]]
 * [[Reading | Week 6 Reading and Response ]]
 
+*Week 6*
+* [[Resources | Week 6 Resources]]
+
 
   
 
