@@ -13,4 +13,5 @@ _[Name of API exploring](http://developer.spotify.com)_
 **Caroline Brooks**
 
 _[Spotify](http://developer.spotify.com)_
+* I am trying to get: Artists, tracks for an artists, and putting tracks on a playlist
 
