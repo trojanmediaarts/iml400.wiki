@@ -9,3 +9,8 @@ _[Name of API exploring](http://developer.spotify.com)_
 ---
 
 ...
+
+**Caroline Brooks**
+
+_[Spotify](http://developer.spotify.com)_
+
