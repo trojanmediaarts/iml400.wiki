@@ -26,6 +26,12 @@ _[NPR](http://dev.npr.org/)_
 
 ---
 
+**Alya Omar**
+__[Google Maps](https://developers.google.com/maps/documentation/geocoding/start)_
+*I am trying to find an estimated time for a trip.
+
+--- 
+
 **Alex Bowman**  
 _[Google Maps](https://developers.google.com/maps/documentation/geocoding/start)_
 * Using the Google Maps API I am trying to convert addresses to longitude and latitude coordinates. 
