@@ -56,3 +56,7 @@ _[Flickr](https://www.flickr.com/services/api/)
 * I am getting photos from my own albums. I am trying to add tags to them.
 
 ---
+
+**Max Naseck**  
+_[Spotify](https://developer.spotify.com/web-api/album-endpoints/)_
+* Getting the artist id for Hall & Oates, getting a list of albums by Hall & Oates (unsuccessful in getting the list) and searching for an album by Hall & Oates. 
