@@ -26,7 +26,6 @@ You may respond if you have a thought, edit or answer. If you do respond please 
 
 3.  Can people feel comfortable and welcomed to a medium that in many ways is accessible by a few? 
 
----
 
 
 ---
