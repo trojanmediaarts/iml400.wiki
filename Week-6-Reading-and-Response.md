@@ -66,3 +66,11 @@ With power structures becoming increasingly focused on information and big data 
 
 ---
 
+#### cdiloreto
+
+1. Alluding to the author's opening paragraph about how relations have expanded from between people, to between people and their environment, to between people and software; how can APIs expand this relationship to help us to better understand the world around us?
+
+2. How can smaller-scale companies benefit from creating APIs?
+
+3. What is the author's definition of 'art'? In the case of creating art through the use of APIs, can these artworks have hierarchy? If so,  how would one judge these pieces of art?
+---
