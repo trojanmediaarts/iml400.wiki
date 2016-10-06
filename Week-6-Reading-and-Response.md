@@ -53,3 +53,16 @@ You may respond if you have a thought, edit or answer. If you do respond please 
 3. It sounds like an API could be useful and interesting a very wide audience, even to people who are not able to even code what we learned in class. Has anyone every created a graphical interface that allows users to pull data from selected API's with minimal coding? Would it be useful?  
 
 ---
+
+#### saniyapo
+
+1. How do open source API’s affect privacy laws, as the network of data continues to grow?  
+
+2. How can we, as students try to understand the broader scale impact of API mashups over time, and what might their pitfalls be?
+
+This might be completely tangential to the topic...
+
+3. With power structures becoming increasingly focused on information and big data sources, API’s seem like the perfect conduit for gathering knowledge, and so do you think the future generations should be taught these languages that are becoming fundamental to the virtual existence of society? 
+
+---
+
