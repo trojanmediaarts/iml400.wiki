@@ -22,3 +22,9 @@ _[Google Maps](https://developers.google.com/maps/documentation/geocoding/start)
 * Using the Google Maps API I am trying to convert addresses to longitude and latitude coordinates. 
 
 ---
+
+
+**Saniya Pole**  
+_[Pokeapi](http://www.pokeapi.co/)_
+* I am trying to get a pokemon name, and its stats and hopefully an image
+---
