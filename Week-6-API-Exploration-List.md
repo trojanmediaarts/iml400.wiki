@@ -26,5 +26,5 @@ _[Google Maps](https://developers.google.com/maps/documentation/geocoding/start)
 
 **Saniya Pole**  
 _[Pokeapi](http://www.pokeapi.co/)_
-* I am trying to get a pokemon name, and its stats and hopefully an image
+* I am trying to get a pokemon name, and its stats and hopefully an image.
 ---
