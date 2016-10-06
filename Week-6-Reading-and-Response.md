@@ -35,3 +35,12 @@ You may respond if you have a thought, edit or answer. If you do respond please 
 3. As there are many issues of privacy and the availability of data today, how will companies choose to release their APIs and what kind of reactions will occur when they choose to limit access?
 
 ---
+
+#### valeriva
+
+1. They only mention the positive outcomes of APIs, but data could be manipulated so easy especially when it is online and everyone has access to it, how do you determine the true from the false?
+2. Could this be linked to words said in videos and other sorts of media besides text to create a better search?
+
+3. Would this continue as an artistic statement or will it transfer to the academic context and be used as legitimately as research conducted currently?
+
+---
