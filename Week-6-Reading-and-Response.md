@@ -44,3 +44,12 @@ You may respond if you have a thought, edit or answer. If you do respond please 
 3. Would this continue as an artistic statement or will it transfer to the academic context and be used as legitimately as research conducted currently?
 
 ---
+
+#### abowman
+1. Although it sounds like the Open API Model worked for twitter, did they have a significant  amount of negative experiences as well? 
+
+2. Do API's simply update as the database they are referencing is updated? Or is additional work necessary to update the API as well? 
+
+3. It sounds like an API could be useful and interesting a very wide audience, even to people who are not able to even code what we learned in class. Has anyone every created a graphical interface that allows users to pull data from selected API's with minimal coding? Would it be useful?  
+
+---
