@@ -17,6 +17,15 @@ _[Spotify](http://developer.spotify.com)_
 
 ---
 
+---
+
+**Tammu Do**  
+_[Spotify](http://developer.spotify.com)_
+_[NPR](http://dev.npr.org/)_
+* Practice getting artists playlist, top tracks, and etc. Wants to get access to NPR API.   
+
+---
+
 **Alex Bowman**  
 _[Google Maps](https://developers.google.com/maps/documentation/geocoding/start)_
 * Using the Google Maps API I am trying to convert addresses to longitude and latitude coordinates. 
