@@ -18,6 +18,19 @@ You may respond if you have a thought, edit or answer. If you do respond please 
 
 ---
 
+#### tammydo
+
+1. Would having these bridges between data propel us into a movement or just frighten us?
+
+2. As an Art medium and other digital mediums, how far can we get with a desensitized society. 
+
+3.  Can people feel comfortable and welcomed to a medium that in many ways is accessible by a few? 
+
+---
+
+
+---
+
 #### bcbrooks13
 
 1. What is the act of "bridging?"
@@ -25,6 +38,8 @@ You may respond if you have a thought, edit or answer. If you do respond please 
 2. Why was it shocking for Twitter to keep their API open? 
 
 3. Is there a way to add visuals or CSS to an API? 
+
+---
 
 #### naseck
 
