@@ -49,3 +49,8 @@ _[Google Maps](https://developers.google.com/maps/documentation/geocoding/start)
 * I'm very interested in the Google Maps API. Mainly I'm super impressed with the amount of geographical data available through this web application. Google Maps has somehow mapped the entire world, even remote areas and developing countries. I feel like there are a lot of discoveries to be made with this information.
 
 ---
+
+**Carolyn DiLoreto**  
+_[Flickr]https://www.flickr.com/services/api/
+* I am getting photos from my own albums. I am trying to add tags to them.
+---
