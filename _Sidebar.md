@@ -46,7 +46,7 @@
 
 *Week 7*
 * [[Resources | Week 7 Resources]]
-
+* [[Slides | Week 7 Slides]]
 
   
 
