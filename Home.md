@@ -11,7 +11,10 @@ _SCI L105_
 
 __Professor:__ _Dr. Rhazes Spell_  
 __Email:__ rspell {at} usc {dot} edu  
-__Office Hours:__  
+__Office Hours:__  _Monday 3:00 - 4:00 PM_  
+
+__Student Assistant__: _Michael K_
+__Office Hours:__  _Tuesday 1:00 - 2:00 PM_  
 
 ## Introduction
 
