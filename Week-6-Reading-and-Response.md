@@ -73,4 +73,5 @@ With power structures becoming increasingly focused on information and big data 
 2. How can smaller-scale companies benefit from creating APIs?
 
 3. What is the author's definition of 'art'? In the case of creating art through the use of APIs, can these artworks have hierarchy? If so,  how would one judge these pieces of art?
+
 ---
