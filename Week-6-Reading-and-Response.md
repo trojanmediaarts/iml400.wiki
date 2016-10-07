@@ -89,3 +89,13 @@ With power structures becoming increasingly focused on information and big data 
 3. What is the author's definition of 'art'? In the case of creating art through the use of APIs, can these artworks have hierarchy? If so,  how would one judge these pieces of art?
 
 ---
+
+#### Mark Vrahas
+
+1. What will it take for every company or government to recognize the importance of making data available? When will every individual discover that they have access to the web beyond what search engines offer? When will data become more part of our communication?
+
+2. Are there any sorts of libraries out there that make developing API's easy and accessible?
+
+3. "Recall that the basic function of an API is to bridge one piece of software to another. In this way, APIs are conduits for the mash-up." What happens when there are so many mash-ups in the world that it becomes impossible to tell what's real?
+
+---
