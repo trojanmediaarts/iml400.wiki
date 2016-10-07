@@ -13,7 +13,7 @@ _[Name of API exploring](http://developer.spotify.com)_
 **Caroline Brooks**
 
 _[Spotify](http://developer.spotify.com)_
-* I am trying to get: User profile, user's saved tracks, and user's playlists
+* I am trying to get: User profile name, user's profile picture, and playlist followers
 
 ---
 
