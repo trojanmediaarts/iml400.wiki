@@ -99,3 +99,11 @@ With power structures becoming increasingly focused on information and big data 
 3. "Recall that the basic function of an API is to bridge one piece of software to another. In this way, APIs are conduits for the mash-up." What happens when there are so many mash-ups in the world that it becomes impossible to tell what's real?
 
 ---
+#### Alya Omar
+1. What is the easiest way to beginning developing APIs? How does one start?
+
+2. To what extent do APIs have to comply with privacy laws in giving out keys?
+
+3. What was Twitter worried about when they decided to open up their API What were the implications and concerns at the very start?
+
+---
