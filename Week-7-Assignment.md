@@ -11,6 +11,12 @@ Here is a [W3 tutorial on functions](http://www.w3schools.com/js/js_functions.as
 
 Here is a [W3 tutorial on objects](http://www.w3schools.com/js/js_objects.asp). If you are uncomfortable with objects then do the tutorial and try the quizzes at the end. 
 
+## 1a. Debugging Tutorial
+As we get into more advanced coding then some of you have done it may be helpful for you to learn some debugging approaches.  This is a short tutorial with useful pointers in helping you track down logical mistakes in your code.  
+
+[Debugging](https://www.khanacademy.org/computing/computer-programming/programming#debugging-programs)  
+
+
 ## 2. W3 Data Tutorial
 Review the [Introduction](http://www.w3schools.com/w3css/w3data_home.asp) and [Objects](http://www.w3schools.com/w3css/w3data_objects.asp) sections of the W3 Data documentation.  
 Make sure that you do the interactive "Try It" exercises too.
