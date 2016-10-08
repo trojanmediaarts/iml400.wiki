@@ -17,7 +17,11 @@ Make sure that you do the interactive "Try It" exercises too.
 
 ## 3. A Demo
 
-Checkout this code from the repository. I made a 1 page tutorial that demonstrates basic W3 Data usage with Spotify data. This is a non-interactive, smaller dataset excerpt from the example that I was showing in class.  
+Checkout [this code](https://github.com/trojanmediaarts/iml400/tree/master/week7/code/w3Data-example) from the repository.  
+
+_(If you update your repository in the Github client then you will have the code. Alternatively, you can grab a zip file of the entire repository, unzip it, and then navigate to: week7/code/w3-example )_  
+  
+ I made a 1 page tutorial that demonstrates basic W3 Data usage with Spotify data. This is a non-interactive, smaller dataset excerpt from the example that I was showing in class.  
 
 Read the HTML page for instructions.  
 
