@@ -60,3 +60,9 @@ _[Flickr](https://www.flickr.com/services/api/)
 **Max Naseck**  
 _[Spotify](https://developer.spotify.com/web-api/album-endpoints/)_
 * Getting the artist id for Hall & Oates, getting a list of albums by Hall & Oates (unsuccessful in getting the list) and searching for an album by Hall & Oates. 
+
+---
+
+**Rachel**  
+_[Spotify](https://developer.spotify.com/web-api/get-recommendations/)_
+* Creating a recommended playlist according to a specific genre.
