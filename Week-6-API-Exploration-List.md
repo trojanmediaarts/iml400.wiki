@@ -63,6 +63,6 @@ _[Spotify](https://developer.spotify.com/web-api/album-endpoints/)_
 
 ---
 
-**Rachel**  
+**Rachel Kim**  
 _[Spotify](https://developer.spotify.com/web-api/get-recommendations/)_
 * Creating a recommended playlist according to a specific genre.
