@@ -1,4 +1,26 @@
-## 1. Spotify API 
+## 1.  API
+
+_(If you would like to explore another API other than Spotify then shoot me an email. If we have already spoken then feel free to proceed with your custom assignment. )_
+
+### Getting started 
+Given the general state of confusion in class I am providing the starter code that I wrote at the end of yesterdays session.  You can check the code out of the class repository. It is under the folder ```api/challenge```
+
+Complete as many of the following challenges as you can and post them to your Storm Account.
+
+### Challenge 1
+Make a copy of ```demo-live.html``` and rename it to ```api-challenge1.html```.  
+Can you design the results to display an image and the artist name?
+
+
+### Challenge 2
+Make a copy of ```demo-live.html``` and rename it to ```api-challenge2.html```.  
+Can you change the query from an artist query to an **album** query for the term 'acapella'?
+* Display the Album name and Album image.
+* Can you make the Album image a link to the Spotify Page.
+
+Using the exact same 
+
+
 
 ## 2. W3 Data Tutorial
 Review the [Introduction](http://www.w3schools.com/w3css/w3data_home.asp) and [Objects](http://www.w3schools.com/w3css/w3data_objects.asp) sections of the W3 Data documentation.  
