@@ -1,4 +1,4 @@
-## 1.  API
+# 1.  API
 
 _(If you would like to explore another API other than Spotify then shoot me an email. If we have already spoken then feel free to proceed with your custom assignment. )_
 
@@ -6,7 +6,7 @@ On the [[Week 8 Resources]] page there are some reference links that may be usef
 
 ---
 
-### Getting started 
+## Getting started 
 Given the general state of confusion in class I am providing the starter code that I wrote at the end of yesterdays session.  You can check the code out of the class repository. It is under the folder ```api/challenge```
 
 Complete as many of the following challenges as you can and post them to your Storm Account.
