@@ -49,4 +49,7 @@
 * [[Slides | Week 7 Slides]]
 * [[Assignment | Week 7 Assignment]]
   
+*Week 8*
+* [[Resources | Week 8 Resources]]
+* [[Assignment | Week 8 Assignment]]
 
