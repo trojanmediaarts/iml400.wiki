@@ -28,7 +28,8 @@ Make a copy of ```demo-live.html``` and rename it to ```api-challenge3.html```.
 Right now the query runs automatically when you load the page.  
 Change this so that there is a button on the page and the data is fetched from Spotify **only** when the button is clicked.
 
-(help: here is a short tutorial on event handler's with [[Week 8 Resources]]  
-(hint: this is the event handler code that I talked about in class. For reference look at the code in the ```user-input-example``` folder.)
+_(help: here is a short tutorial on event handler's with [[Week 8 Resources]]_  
+
+_(hint: this is the event handler code that I talked about in class. For reference look at the code in the ```user-input-example``` folder.)_
 
 
