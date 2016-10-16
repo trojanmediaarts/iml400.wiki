@@ -70,5 +70,5 @@ _[Spotify](https://developer.spotify.com/web-api/get-recommendations/)_
 ---
 
 **Melody Jiang**  
-_[Spotify](http://developer.spotify.com)_
+_[Spotify](https://developer.spotify.com/web-api/get-list-featured-playlists/)_
 * I am trying to get the artist's id, name, and album's cover image.
