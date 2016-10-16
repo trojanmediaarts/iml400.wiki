@@ -71,4 +71,4 @@ _[Spotify](https://developer.spotify.com/web-api/get-recommendations/)_
 
 **Melody Jiang**  
 _[Spotify](http://developer.spotify.com)_
-* I am trying to get: A list of new releases and most popular tracks for an artist.
+* I am trying to get: Album's cover image and most popular tracks for an artist.
