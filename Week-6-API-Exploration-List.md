@@ -66,3 +66,9 @@ _[Spotify](https://developer.spotify.com/web-api/album-endpoints/)_
 **Rachel Kim**  
 _[Spotify](https://developer.spotify.com/web-api/get-recommendations/)_
 * Creating a recommended playlist according to a specific genre.
+
+---
+
+**Melody Jiang**  
+_[Spotify](http://developer.spotify.com)_
+* I am trying to get: A list of new releases and most popular tracks for an artist.
