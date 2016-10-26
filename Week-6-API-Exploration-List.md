@@ -77,4 +77,4 @@ _[Spotify](https://developer.spotify.com/web-api/get-list-featured-playlists/)_
 
 **Valeri Vazquez Neri**
 [Spotify] (https://developer.spotify.com/web-api/get-users-profile/)_
-* I am trying to get information about a user's followers.  
+* I am trying to get information about a user's followers. (information currently not available should get back null)  
