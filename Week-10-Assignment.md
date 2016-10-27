@@ -10,9 +10,9 @@ Week 10 Assignment
 ### rspell
 1. [political compass](http://politicalcompass.org)  
    one of my all time favorite websites. the mapping between you and famous people is awesome.
-2. [Rate your Bias](http://www.allsides.com/rate-own-bias)  
+2. [rate your bias](http://www.allsides.com/rate-own-bias)  
    great site, horrible quiz. there is no mystery in this quiz. you can easily predict the outcome based on your answers.  
-3. [Whose your spirit animal](http://www.spiritanimal.info/spirit-animal-quiz/)
+3. [spirit animal](http://www.spiritanimal.info/spirit-animal-quiz/)  
    A quiz that assigns you a spirit animal?? Come on who wouldn't want to do this?! How accurate is it though??? They seem to believe it.  
 
 ---
