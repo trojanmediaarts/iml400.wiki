@@ -56,3 +56,4 @@
 *Week 10*
 * [[Resources | Week 10 Resources]]
 * [[Assignment | Week 10 Assignment]]
+* [[Reading and Response | Week 10 Reading]]
