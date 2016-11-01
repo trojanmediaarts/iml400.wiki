@@ -35,3 +35,10 @@ You may respond if you have a thought, edit or answer. If you do respond please 
 
 3. insight question3?
 
+#### tammydo
+
+1. The UX Articles overall address a need for memorability and familiarity. Sometimes software updates especially for front-end changes are unnecessary and can ruin a legacy of efficient interaction. I am wondering if Apple's ios recent updates are starting to feel uncomfortable, too much change, and too ambitious? 
+
+2. Following that thought, incremental changes (if that is even necessary in some cases) to an already successful system may be the best. But then again, when a new change comes into play for a system, doesn't the context of the needs of ID change as well? 
+
+3. Ambisonic sound is compelling for VR. For web and mobile systems, are they annoying, distracting, or satisfying? 
