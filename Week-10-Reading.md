@@ -59,7 +59,7 @@ Intriguing Quizzes
 
 2. [16 Personality Test: Meyers & Briggs] (https://www.16personalities.com/free-personality-test)  Meyers & Briggs personality tests are common. This one has been a topic of conversation among my friends. The friendly visual language also adds to its sucess. 
 
-3. [Mental Health Assessment] (http://psychologytoday.tests.psychtests.com/take_test.php?idRegTest=3885) Never taken this test, but I am always interested in DIY self-care systems and tool kits. This feels like it could be one. 
+3. [Mental Health Assessment] (http://psychologytoday.tests.psychtests.com/take_test.php?idRegTest=3885) I am a fan of accessible holistic health care...Never taken this test, but I am always interested in DIY self-care systems and tool kits. This feels like it could be one. 
 
 ---
 
