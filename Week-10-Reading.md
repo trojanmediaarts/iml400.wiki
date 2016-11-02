@@ -33,7 +33,10 @@ You may respond if you have a thought, edit or answer. If you do respond please 
 
 2. insight question2?
 
-3. insight question3?
+3. insight question3?  
+
+---  
+
 
 #### tammydo
 
