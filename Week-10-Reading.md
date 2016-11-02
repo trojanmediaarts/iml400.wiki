@@ -55,11 +55,11 @@ Quiz Readings
 
 Intriguing Quizzes  
 
-1. [Test Your Emotional Intelligence] (http://greatergood.berkeley.edu/ei_quiz/)  
+1. [Test Your Emotional Intelligence] (http://greatergood.berkeley.edu/ei_quiz/) A quiz about emotional intelligence? This caught my attention, because as someone who is a regular therapy patient, I wonder how much I have left to 'grow' (noting that healing and growth isn't linear or fixed on a 'standard scale.' 
 
-2. [16 Personality Test: Meyers & Briggs] (https://www.16personalities.com/free-personality-test)  
+2. [16 Personality Test: Meyers & Briggs] (https://www.16personalities.com/free-personality-test)  Meyers & Briggs personality tests are common. This one has been a topic of conversation among my friends. The friendly visual language also adds to its sucess. 
 
-3. [Mental Health Assessment] (http://psychologytoday.tests.psychtests.com/take_test.php?idRegTest=3885)
+3. [Mental Health Assessment] (http://psychologytoday.tests.psychtests.com/take_test.php?idRegTest=3885) Never taken this test, but I am always interested in DIY self-care systems and tool kits. This feels like it could be one. 
 
 ---
 
