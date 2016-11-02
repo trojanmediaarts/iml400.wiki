@@ -51,9 +51,14 @@ Quiz Readings
 
 2. The Quiz Articles also reminded me how naturally insecure we are. Are these quizzes part of our daily ritual of affirmations?...pretty cool
 
-3.  I am trying to find if that ideal 'mystery' element is still tangible for quizzes, since in my opinion they have lost a bit of their luster at least in this past year. 
+3.  I am trying to find if that ideal 'mystery' element is still tangible for quizzes, since in my opinion they have lost a bit of their luster at least in this past year.  
 
+Intriguing Quizzes  
 
+1. [Test Your Emotional Intelligence] (http://greatergood.berkeley.edu/ei_quiz/)  
+
+2.
+3.
 
 ---
 
