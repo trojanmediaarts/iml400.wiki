@@ -22,3 +22,12 @@ Week 10 Assignment
 
 ---
 
+### naseck
+1. [what dog are you](http://www.playbuzz.com/toddbriscoelittlethings10/what-dog-breed-are-you)  
+   I really like this quiz because of the enticing subject matter and how the quiz is presented. There are hardly any words, and the quiz is very visual and image-based.
+2. [can you pass this geography test?](https://www.buzzfeed.com/jamiejones/can-you-pass-this-true-or-false-geography-quiz?utm_term=.xiDKV978Y#.oiXpX7V0q)  
+   I don’t think that this quiz is very creative except for the title. The title of the quiz is what makes it enticing and challenges the participant to take it.
+3. [drum fill friday](http://www.npr.org/sections/allsongs/2015/10/02/445031959/drum-fill-friday-for-oct-2)  
+  As a musician, I really like this quiz. It is very challenging and creative and it really does test the knowledge of the music you know. 
+
+---
