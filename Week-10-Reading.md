@@ -52,3 +52,24 @@ Quiz Readings
 2. The Quiz Articles also reminded me how naturally insecure we are. Are these quizzes part of our daily ritual of affirmations?...pretty cool
 
 3.  
+
+---
+
+#### naseck
+
+UX
+1. It is interesting how psychology is so important to UX. As UX continues to inundate our lives, will it influence how our minds process information?
+
+2. How many minutes total would people be playing Angry Birds if the response time was accurate and not super slow?
+
+3. The Angry Birds article is interesting because it goes into great analysis of the game. Did the creators of the game also take all of this into mind or did they just get lucky?
+
+Quizzes
+1. Are these online quizzes a fad?
+
+2. Why do people take quizzes about themselves when they can often predict the answers?
+
+3. Do online quizzes reveal insecurities?
+
+---
+
