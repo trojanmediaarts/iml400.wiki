@@ -57,7 +57,7 @@ Intriguing Quizzes
 
 1. [Test Your Emotional Intelligence] (http://greatergood.berkeley.edu/ei_quiz/)  
 
-2.  
+2.  [16 Personality Test: Meyers & Briggs] (https://www.16personalities.com/free-personality-test)
 
 3.
 
