@@ -59,7 +59,7 @@ Intriguing Quizzes
 
 2. [16 Personality Test: Meyers & Briggs] (https://www.16personalities.com/free-personality-test)  
 
-3.
+3. [Mental Health Assessment] (http://psychologytoday.tests.psychtests.com/take_test.php?idRegTest=3885)
 
 ---
 
