@@ -42,11 +42,11 @@ UX Readings
 
 2. Following that thought, incremental changes (if that is even necessary in some cases) to an already successful system may be the best. But then again, when a new change comes into play for a system, doesn't the context of the needs of ID change as well? 
 
-3. Ambisonic sound is compelling for VR. For web and mobile systems, are they annoying, distracting, or satisfying?
+3. Ambisonic sound is compelling for VR. For web and mobile systems, are they annoying, distracting, or satisfying?...ALSO the angry birds article reminds me of 'Rocket League's success. 
 
 Quiz Readings
 1. At some point reading through the quiz articles, I wonder: have we done it all? What quiz options do we have left that would intrigue us other than pop-culture quizzes? 
 
-2. 
+2. The Quiz Articles also reminded me how naturally insecure we are. Are these quizzes part of our daily ritual of affirmations?...pretty cool
 
 3.  
