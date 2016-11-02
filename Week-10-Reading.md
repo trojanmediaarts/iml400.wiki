@@ -37,14 +37,16 @@ You may respond if you have a thought, edit or answer. If you do respond please 
 
 #### tammydo
 
-UX Readings
+UX Readings  
+
 1. The UX Articles overall address a need for memorability and familiarity. Sometimes software updates especially for front-end changes are unnecessary and can ruin a legacy of efficient interaction. I am wondering if Apple's ios recent updates are starting to feel uncomfortable, too much change, and too ambitious? 
 
 2. Following that thought, incremental changes (if that is even necessary in some cases) to an already successful system may be the best. But then again, when a new change comes into play for a system, doesn't the context of the needs of ID change as well? 
 
 3. Ambisonic sound is compelling for VR. For web and mobile systems, are they annoying, distracting, or satisfying?...ALSO the angry birds article reminds me of 'Rocket League's success. 
 
-Quiz Readings
+Quiz Readings  
+  
 1. At some point reading through the quiz articles, I wonder: have we done it all? What quiz options do we have left that would intrigue us other than pop-culture quizzes? 
 
 2. The Quiz Articles also reminded me how naturally insecure we are. Are these quizzes part of our daily ritual of affirmations?...pretty cool
