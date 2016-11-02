@@ -57,7 +57,8 @@ Intriguing Quizzes
 
 1. [Test Your Emotional Intelligence] (http://greatergood.berkeley.edu/ei_quiz/)  
 
-2.
+2.  
+
 3.
 
 ---
