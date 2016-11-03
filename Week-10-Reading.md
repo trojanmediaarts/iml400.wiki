@@ -88,6 +88,7 @@ Quizzes
 
 #### abowman
 UX:
+
 1. While goal driven design may be design first, then code, is there a valid argument to design with the coding in mind? For example, could you be put in a situation where the site must be coded to run quickly enough, yet to do so you may have to sacrifice design? 
 
 2. Affordance design: How often do we really experience this anymore? Is society well-versed enough in technology that we do not have to take this into consideration
@@ -95,6 +96,7 @@ UX:
 3. Angry Birds: Does the design itself allow the user to create a schema throughout time with the game, or is it related to the different levels and storyline? 
  
 Quizzes: 
+
 1. Is there a point where quizzes become so transparent that they lose validity and fall susceptible to the users wish? 
 
 2.Is part of the quiz’s success attributable to its ambiguity? Is someone more likely to share it if they get a drastically different answer than what they had predicted/imagined? 
