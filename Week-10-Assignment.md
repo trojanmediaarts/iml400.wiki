@@ -31,3 +31,13 @@ Week 10 Assignment
   As a musician, I really like this quiz. It is very challenging and creative and it really does test the knowledge of the music you know. 
 
 ---
+
+### abowman
+1. [can we guess your real age](https://www.playbuzz.com/gregs/can-we-guess-your-real-age)  
+   Entertaining, yet the last question asks you if your young or old which seems a little like cheating
+2. [what career should you actually have?](https://www.buzzfeed.com/ashleyperez/what-career-should-you-have?utm_term=.rgnx3dDrv#.ugewr74Kq)  
+   I feel like this is a classic buzzfeed quiz. Potentially insightful and uses some interesting data points.   
+3. [What sons of anarchy character are you?](http://www.playbuzz.com/xtinak10/what-sons-of-anarchy-character-are-you?utm_source=adwords.com&utm_medium=prom-gg&utm_campaign=otr)  
+   The quiz is pretty crappy and obvious, but the shows awesome so I did it anyway. 
+
+---
