@@ -7,9 +7,12 @@
 
 **[[Syllabus]]** 
    * *[Weekly Schedule](https://github.com/trojanmediaarts/iml400/wiki/Syllabus#weekly-schedule)*  
+
+**[[Final Project]]**
   
 **[[Resources]]**  
   
+
 **[Tools](https://github.com/trojanmediaarts/iml400/wiki/Syllabus#tools)**
 
 *Week 1*
