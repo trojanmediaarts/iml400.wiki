@@ -41,3 +41,13 @@ Week 10 Assignment
    The quiz is pretty crappy and obvious, but the shows awesome so I did it anyway. 
 
 ---
+
+### saniyapo
+1. [We Know Your Age And Location Based On These Five TV Questions](https://www.buzzfeed.com/angelospagnolo/we-know-your-age-and-location-based-on-these-five-tv-questio?utm_term=.krl100yLa6#.navJOOZrp9)  
+   This predicted my age and location as 33 in Omaha. Not sure why, but really interesting to try and see how they map the answers to the results.
+2. [Which 6 Word Story Describes Your Personality?](http://theberry.com/2016/05/05/which-6-word-story-describes-your-personality/)  
+   Funny quiz, didn't notice a direct co-relation between the answers and the final result. My 6 word story was "Tripped over tragedy, stumbled upon luck".  
+3. [Which Dystopia Would You Thrive In?](http://www.playbuzz.com/franrt10/which-dystopia-would-you-thrive-in#half)  
+  Given that its essentially the same topic I'm exploring for the final, it was interesting to see how they decided the results. There isn't any direct relation with any specific dystopian novels, the options are more defined as broad categories. My result was that I would thrive in Zombieland (good to know).
+
+---
