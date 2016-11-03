@@ -40,6 +40,7 @@ Week 10 Assignment
 3. [What sons of anarchy character are you?](http://www.playbuzz.com/xtinak10/what-sons-of-anarchy-character-are-you?utm_source=adwords.com&utm_medium=prom-gg&utm_campaign=otr)  
    The quiz is pretty crappy and obvious, but the shows awesome so I did it anyway. 
 --- 
+
 ### alyaomar
 1. [EQ](http://www.ihhp.com/free-eq-quiz/)  
    I really like this quiz because EQ is a very abstract thing that not a lot of people think about. 
@@ -47,6 +48,7 @@ Week 10 Assignment
   I LOVE taking these quizzes. I do them in my free time. The design gives me such a satisfaction when you get a right answer.
 3. [Color IQ] (http://www.xrite.com/en/hue-test)
   This was a game that caught my eye because of its beauty. I realize through this assignment that I shy away from radio buttons and true or false quizzes 
+
 ---
 
 ### saniyapo
