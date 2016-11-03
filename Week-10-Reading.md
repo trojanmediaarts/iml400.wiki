@@ -99,8 +99,8 @@ Quizzes:
 
 1. Is there a point where quizzes become so transparent that they lose validity and fall susceptible to the users wish? 
 
-2.Is part of the quiz’s success attributable to its ambiguity? Is someone more likely to share it if they get a drastically different answer than what they had predicted/imagined? 
+2. Is part of the quiz’s success attributable to its ambiguity? Is someone more likely to share it if they get a drastically different answer than what they had predicted/imagined? 
 
-3.While the quizzes may be a source of pride, can’t they also be potentially hurtful depending on their results? 
+3. While the quizzes may be a source of pride, can’t they also be potentially hurtful depending on their results? 
 
 ---
