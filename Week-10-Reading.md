@@ -38,6 +38,24 @@ You may respond if you have a thought, edit or answer. If you do respond please 
 ---  
 
 
+
+### alyaomar
+
+UX Readings
+
+1. is there a way that we can use the fourth dimension, the physical hardware, in our quiz designs?
+2. I like the component of "permitting easy reversal of actions." I wonder if the anxiety Shneiderman mentions bodes any significant effect on the user's final results.
+3. Did the Angry Bird makers consciously make these decisions that make it so successful? What were their primary objectives in ideating the game?
+
+Quiz Readings
+
+1. 
+2. 
+3. 
+
+
+---
+
 #### tammydo
 
 UX Readings  
