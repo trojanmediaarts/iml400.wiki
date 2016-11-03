@@ -104,3 +104,21 @@ Quizzes:
 3. While the quizzes may be a source of pride, can’t they also be potentially hurtful depending on their results? 
 
 ---
+#### saniyapo
+
+UX Readings:
+1. In our fast-paced lives, have we come to appreciate the occasional “slowing down” in time based responses?
+
+2. So if we like some mystery, but we also like our expectations being managed and having a sense of ”control”, how can a designer find the right balance between the two? 
+
+3. Specifically regarding games, if sound is considered an integral part of the user experience, how do you design a product that works even without any sound? From personal experience, I often prefer to not have any sound at all when playing most games, and how does that add/subtract from the experience? 
+
+Quiz Readings:
+
+1. Why do we like being categorized?
+
+2. If self-perception dictates whether you will agree/disagree with the results of the quiz, in some cases do we end up conjuring hypothetical versions of ourselves to answer all the questions?
+
+3. Will we run out of arbitrary topics to create quizzes on, or will we start delving into them deeper instead?
+
+---
