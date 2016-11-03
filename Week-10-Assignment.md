@@ -62,10 +62,10 @@ Week 10 Assignment
 ---
 
 ### mvrahas
-1. [Where do you talk like you're from?](http://www.nytimes.com/interactive/2013/12/20/sunday-review/dialect-quiz-map.html?_r=0)  
+1. [NY Times - Where do you talk like you're from?](http://www.nytimes.com/interactive/2013/12/20/sunday-review/dialect-quiz-map.html?_r=0)  
    Everybody I have seen take this quiz has gotten super accurate results about where they're from. I guess you can tell a lot about somebody based on how they talk.
-2. [rate your bias](http://www.allsides.com/rate-own-bias)  
-   great site, horrible quiz. there is no mystery in this quiz. you can easily predict the outcome based on your answers.  
+2. [Buzzfeed - Food Quiz](https://www.buzzfeed.com/farrahpenn/we-know-your-age-and-location-based-on-this-food-test?utm_term=.puRXAM7NxZ#.kibPRxkL1X)  
+  This quiz makes me laugh because it just doesn't make any sense at all. Never the less, it's fun and that's what keeps you coming back.  
 3. [spirit animal](http://www.spiritanimal.info/spirit-animal-quiz/)  
    A quiz that assigns you a spirit animal?? Come on who wouldn't want to do this?! How accurate is it though??? They seem to believe it.  
 
