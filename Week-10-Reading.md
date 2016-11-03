@@ -49,9 +49,11 @@ UX Readings
 
 Quiz Readings
 
-1. 
-2. 
-3. 
+1. What was it about Buzzfeed quizzes that set the company apart from all of the other million quizzes in circulation in the web?
+
+2. Their biggest goal is to make quizzes that make people feel personal and like they relate. Is this the same goal for users as well?
+
+3. What makes a buzzfeed quiz flop? (She never answered this and I wanted to know)
 
 
 ---
