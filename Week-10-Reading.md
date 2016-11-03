@@ -107,6 +107,8 @@ Quizzes:
 #### saniyapo
 
 UX Readings:
+
+
 1. In our fast-paced lives, have we come to appreciate the occasional “slowing down” in time based responses?
 
 2. So if we like some mystery, but we also like our expectations being managed and having a sense of ”control”, how can a designer find the right balance between the two? 
