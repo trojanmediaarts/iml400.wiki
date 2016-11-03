@@ -78,3 +78,13 @@ Week 10 Assignment
    Doesn't matter if it's wrong, just has to be entertaining. It is very image heavy, quick to take, plays on pop culture, and has light-hearted quirky language. It got my age completely wrong but the experience of completing the quiz was more entertaining the result.
 3. [Are You a Narcissist?](http://time.com/3136687/narcissist-quiz/)  
    Kind of interesting but ridiculous results. I'm still unsure what the intention of the quiz was—entertainment or truth?
+
+---
+
+### bcbrooks
+1. [How Normal Are Your Beauty Habits?](https://www.buzzfeed.com/remeepatel/how-weird-is-your-beauty-routine-compare-to-everyone-else?utm_term=.wjNzZQ2wR#.vn4648O5m)  
+   I like this quiz because it has a different format. After you answer each question, the quiz shows you how your answer compares to the other quiz takers. 
+2. [This Test Will Reveal Where You Should Live And What Career You Should Have](https://www.buzzfeed.com/sandramendez1/we-know-where-you-should-live-and-what-career-you-should-act?utm_term=.vl0GkRBKO#.eyJM6O4mb)  
+   I thought this quiz was interesting... they use very strange methods of dictating your profession and where you are going to live... For instance, what kind of burrito do you like? and whats your favorite tbt song? Anyways, fun questions! 
+3. [Which Awkward TV Character Are You?](http://www.zimbio.com/quiz/vxyltztnW1s/Awkward+TV+Character)  
+ This quiz gives you an opening page instead of jumping straight into the quiz. Also the questions were really fun and related directly to the quiz title. 
