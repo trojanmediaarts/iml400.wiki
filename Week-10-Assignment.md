@@ -76,9 +76,8 @@ Week 10 Assignment
    I live for Click Hole. This quiz basically describes the entire site—it doesn't take anything seriously and is intended to make you question "WHY??" and laugh if that's your cup of tea.
 2. [Which 2016 Meme are You](https://www.buzzfeed.com/sabrinabb/which-2016-meme-are-you-1njud?utm_term=.crP1RGNRGK#.vv6OgEkgEX)  
    Doesn't matter if it's "wrong," just has to be entertaining. It is very image heavy, easy to take, and plays on pop culture. You're going to laugh no matter what the result is but curiosity killed the cat.
-3. [Are You a Narcissist?](http://time.com/3136687/narcissist-quiz/)  
-   Kind of interesting but ridiculous results. I'm still unsure what the intention of the quiz was—entertainment or truth?
-
+3. [Who Said It: Donald Trump Or Lucille Bluth?](https://www.buzzfeed.com/katlock/who-said-it-donald-trump-or-lucille-bluth-1u7ty)  
+   I love this quiz because of how hilariously surprising some of the answers are and it is somewhat informative.
 ---
 
 ### bcbrooks
