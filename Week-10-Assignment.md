@@ -74,8 +74,8 @@ Week 10 Assignment
 ### cdiloreto
 1. [Are?](http://www.clickhole.com/quiz/are-4796)  
    I live for Click Hole. This quiz basically describes the entire site—it doesn't take anything seriously and is intended to make you question "WHY??" and laugh if that's your cup of tea.
-2. [We Know Your Exact Age Based On Your Hipster Food Choices](https://www.buzzfeed.com/jonmichaelpoff/we-know-your-exact-age-based-on-your-hipster-food?utm_term=.wlxbzjrzjG#.pcn8Oe0Oe6)  
-   Doesn't matter if it's wrong, just has to be entertaining. It is very image heavy, quick to take, plays on pop culture, and has light-hearted quirky language. It got my age completely wrong but the experience of completing the quiz was more entertaining the result.
+2. [Which 2016 Meme are You](https://www.buzzfeed.com/sabrinabb/which-2016-meme-are-you-1njud?utm_term=.crP1RGNRGK#.vv6OgEkgEX)  
+   Doesn't matter if it's "wrong," just has to be entertaining. It is very image heavy, easy to take, and plays on pop culture. You're going to laugh no matter what the result is but curiosity killed the cat.
 3. [Are You a Narcissist?](http://time.com/3136687/narcissist-quiz/)  
    Kind of interesting but ridiculous results. I'm still unsure what the intention of the quiz was—entertainment or truth?
 
