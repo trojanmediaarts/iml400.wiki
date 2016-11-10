@@ -181,6 +181,6 @@ Quiz Readings:
 
 1. Is it ethical for Buzzfeed and Clickhole to make content that wastes our time? Obviously it isn't. But at what point would it become an ethical problem?
 
-2. If self-perception dictates whether you will agree/disagree with the results of the quiz, in some cases do we end up conjuring hypothetical versions of ourselves to answer all the questions?
+2. Why do people want to know more about their own personality? And why do they want an internet quiz to do it?
 
-3. Will we run out of arbitrary topics to create quizzes on, or will we start delving into them deeper instead?
+3. Do the Buzzfeed creators know what will become viral and what won't? Have they boiled it down to a science?
