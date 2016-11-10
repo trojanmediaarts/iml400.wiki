@@ -179,7 +179,7 @@ UX Readings:
 
 Quiz Readings:
 
-1. Why
+1. Is it ethical for Buzzfeed and Clickhole to make content that wastes our time? Obviously it isn't. But at what point would it become an ethical problem?
 
 2. If self-perception dictates whether you will agree/disagree with the results of the quiz, in some cases do we end up conjuring hypothetical versions of ourselves to answer all the questions?
 
