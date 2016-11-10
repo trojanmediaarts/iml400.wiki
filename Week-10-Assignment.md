@@ -87,3 +87,14 @@ Week 10 Assignment
    I thought this quiz was interesting... they use very strange methods of dictating your profession and where you are going to live... For instance, what kind of burrito do you like? and whats your favorite tbt song? Anyways, fun questions! 
 3. [Which Awkward TV Character Are You?](http://www.zimbio.com/quiz/vxyltztnW1s/Awkward+TV+Character)  
  This quiz gives you an opening page instead of jumping straight into the quiz. Also the questions were really fun and related directly to the quiz title. 
+
+
+---
+
+### mjiang
+1. [The Impossible Quiz](http://www.addictinggames.com/puzzle-games/theimpossiblequiz.jsp)  
+   This is an almost impossible quiz! Some questions require insane logic, and some require guessing. If you get three wrongs then game over.
+2. [Which Character From "The Hobbit" Are You?](http://games.washingtonpost.com/quiz/?game=personality_which-character-from-the-hobbit-are-you)  
+   I’m a Hobbit fan, and so this character test interests me, but the questioning is fairly simple, and it kind of bores you after one test. I can’t believe I’m Thorin!  
+3. [Can You Actually See All The Colors?](http://www.popsugar.com/tech/Guess-Colors-Quiz-37777179)  
+   A vision test with colors, you need to choose the one that is a slightly different color from the rest. This could be very hard for people who are a little color blind. 
