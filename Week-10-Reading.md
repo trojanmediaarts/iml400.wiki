@@ -173,7 +173,7 @@ UX Readings:
 
 1. Why is it necessary to break down design into IxD, UX, or any other X? Aren't things like useability, simplicity, attractiveness, and learnability important considerations for any kind of work in design? 
 
-2. So if we like some mystery, but we also like our expectations being managed and having a sense of ”control”, how can a designer find the right balance between the two? 
+2. To what extent does psychological research factor into the everyday work of most UX designers.
 
 3. Specifically regarding games, if sound is considered an integral part of the user experience, how do you design a product that works even without any sound? From personal experience, I often prefer to not have any sound at all when playing most games, and how does that add/subtract from the experience? 
 
