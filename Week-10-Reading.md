@@ -175,11 +175,11 @@ UX Readings:
 
 2. To what extent does psychological research factor into the everyday work of most UX designers.
 
-3. Specifically regarding games, if sound is considered an integral part of the user experience, how do you design a product that works even without any sound? From personal experience, I often prefer to not have any sound at all when playing most games, and how does that add/subtract from the experience? 
+3. I get that "faster is better" in interface design, but how is angry birds an example of interface design that challenges this principle. Birds flying slowly is more a feature of the gameplay narrative rather than the interface.
 
 Quiz Readings:
 
-1. Why do we like being categorized?
+1. Why
 
 2. If self-perception dictates whether you will agree/disagree with the results of the quiz, in some cases do we end up conjuring hypothetical versions of ourselves to answer all the questions?
 
