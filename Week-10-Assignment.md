@@ -78,6 +78,7 @@ Week 10 Assignment
    Doesn't matter if it's "wrong," just has to be entertaining. It is very image heavy, easy to take, and plays on pop culture. You're going to laugh no matter what the result is but curiosity killed the cat.
 3. [Who Said It: Donald Trump Or Lucille Bluth?](https://www.buzzfeed.com/katlock/who-said-it-donald-trump-or-lucille-bluth-1u7ty)  
    I love this quiz because of how hilariously surprising some of the answers are and it is somewhat informative.
+
 ---
 
 ### bcbrooks
@@ -87,7 +88,6 @@ Week 10 Assignment
    I thought this quiz was interesting... they use very strange methods of dictating your profession and where you are going to live... For instance, what kind of burrito do you like? and whats your favorite tbt song? Anyways, fun questions! 
 3. [Which Awkward TV Character Are You?](http://www.zimbio.com/quiz/vxyltztnW1s/Awkward+TV+Character)  
  This quiz gives you an opening page instead of jumping straight into the quiz. Also the questions were really fun and related directly to the quiz title. 
-
 
 ---
 
