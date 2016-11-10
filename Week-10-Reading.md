@@ -144,3 +144,25 @@ Quiz Readings:
 3. Will we run out of arbitrary topics to create quizzes on, or will we start delving into them deeper instead?
 
 ---
+
+#### bcbrooks
+
+UX
+
+1. What are some examples of schema formation?
+
+2. What are the elements of a schema formation? 
+
+3. What is a good response time for a successful user interface design? 
+
+4. Is short term memory a term used for data collection as well as human memory? 
+
+Quizzes
+
+1. How do you organize data to make a buzzfeed quiz? Where do you get the data? Do you make it up?
+
+2. What makes a quiz relatable? 
+
+3. How much research goes into the Myers-Briggs quiz?
+
+---
