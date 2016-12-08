@@ -184,3 +184,20 @@ Quiz Readings:
 2. Why do people want to know more about their own personality? And why do they want an internet quiz to do it?
 
 3. Do the Buzzfeed creators know what will become viral and what won't? Have they boiled it down to a science?
+
+---
+
+#### melodyjiang
+
+UX Questions:
+
+1. How does designers learn and adjust user interface and interactions based on the errors that users make?
+2. What is the limit for most humans in terms of information processing in short-term memory? What is the difference in designing and programming systems that allow users as the initiators of actions?
+3. What was the process like to eventually achieve an “appropriate visual design” for Angry Bird? How many designers and psychological researchers (if any) were involved in creating this game?
+
+
+Quiz Questions:
+
+1. What topics of quizzes will make the audience super invested in relating the quiz answers to their personal decisions, and what topics generally allow users to simply take it for fun?
+2. How much research and knowledge are needed in the process of creating a quiz of a particular subject?
+3. Can we rely on personality tests to accurately define who we really are? In some sense, the personality tests give people a sense of belonging to a group, so will categorizing yourself based on the personality quiz results benefit or hurt you?
