@@ -136,95 +136,65 @@ Note I may make changes to the content of the class during the semester to impro
 
 
 
-### Week 1 (8/25): Introduction and Setup
+### Week 1 (1/12): Introduction and Setup
 
 * Course introduction
 * Course setup
 * Skills Assessment
 * HTML/CSS review
 
-
-
-
-### Week 2: (9/1) Programming 101 
+### Week 2: (1/19) Programming 101 
 
 * Introduction to logic
 * Program flow
 * Variables
 * Functions
 
-
-
-
-
-
-### Week 3: (9/8) Programming 102 
+### Week 3: (1/26) Programming 102 
 
 * Arrays
 * DOM
 * CSS Shapes Styling
 
-
-
-
-
-
-### Week 4: (9/15) Programming 103 
+### Week 4: (2/2) Programming 103 
 
 * Javascript Objects
 * jQuery and the DOM
 
-
-
-
-
-
-
-
-### Week 5: (9/22) Programming 103.2 jQuery 
+### Week 5: (2/9) Programming 103.2 jQuery 
 
 * jQuery plugins
 
-
-
-
 ### MODULE - APIs and Networking
 
-### Week 6: (9/29) Objects & APIs
+### Week 6: (2/16) Objects & APIs
 
 * Review Javascript Objects
 * JSON 
 * API introduction
 
-
-
-
-
-### Week 7: (10/6) APIs
+### Week 7: (2/23) APIs
 
 * Curating web APIs
 
-
 ### MODULE - Graphics
 
-### Week 8: (10/13) Graphics and SVG
+### Week 8: (3/2) Graphics and SVG
 
 * Introducing SVG
 * Introducing D3
 
-
-
-
-### Week 9: (10/20) Graphics and the Canvas
+### Week 9: (3/9) Graphics and the Canvas
 
 * Introducing the Canvas
 * Native canvas drawing
 * P5js drawing
 
-
 ### MODULE - Net Art
 
-### Week 10: (10/27) Net Art
+### (3/16) SPRING BREAK
+
+### Week 10 (3/23)
 
 * Aesthetics of Net Art
 * Criticality and Net Art
@@ -234,26 +204,26 @@ Note I may make changes to the content of the class during the semester to impro
 
 ### MODULE - UX
 
-### Week 11: (11/3) User Experience
+### Week 11: (3/30) User Experience
 
 * Introduction to User Experience
 * Design principles of effective user interface
 
-### Week 12: (11/10) User Experience
+### Week 12: (4/6) User Experience
 
 * UX Design principles continued 
 * UI Frameworks (Bootstrap, React)
 
-
-### MODULE - Final Projects
-
-### Week 13: (11/17)
+### Week 13: (4/13)
 
 * Studio time
 
 ### NO CLASS November 24: Thanksgiving Holiday 
 
-### Week 14: (12/1)
+### Week 14: (4/20)
+
+
+### Week 14: (4/27)
 
 In class critiques 1-on-1
 
